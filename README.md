@@ -45,8 +45,7 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 
 ## OUTPUT
 
-![Uploading MODEL EXPERIMENT 1.png…]()
-
+<img width="1127" height="808" alt="MODEL EXPERIMENT 1" src="https://github.com/user-attachments/assets/55e226da-7565-4e59-acee-115219270d74" />
 
 
 ## RESULT
